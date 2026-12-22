@@ -3,7 +3,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:1E0B3B,65:3B0764,100:6D28D9&height=140&section=header&text=YonoYuru&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Rustacean%20%E2%80%A2%20Creator&descSize=15&descColor=D8B4FE&descAlignY=62&animation=fadeIn" />
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=600&height=35&lines=Halo%2C+wok+(YonoYuru)!;Ngoding+Rust%2C+JavaScript%2C+dan+jalan+ninja+ku.;Au+ah+malas%2C+pengen+ngoding+aja." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=C084FC&center=true&vCenter=true&width=600&height=35&lines=Halo%2C+wok+(YonoYuru)!;Ngoding+Rust%2C+JavaScript%2C+ialah+jalan+ninja+ku.;Au+ah+malas%2C+pengen+ngoding+aja." alt="Typing SVG" />
   </a>
 </div>
 
@@ -18,7 +18,7 @@
   <a href="https://yonr-u.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=F59E0B&logoWidth=18" alt="Portfolio" />
   </a>
-  <a href="https://saweria.co/USERNAME_KAMU" target="_blank">
+  <a href="https://tako.id/YonoYuru" target="_blank">
     <img src="https://img.shields.io/badge/Donate_%2F_Support-6D28D9?style=for-the-badge&logo=buymeacoffee&logoColor=F59E0B&logoWidth=18" alt="Donasi" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=YonoYuru&label=VIEWS&color=2E1065&style=for-the-badge" alt="Profile Views" />
